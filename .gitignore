@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+.venv/
+dist/
+*.egg-info/
+
+# Node
+node_modules/
+.env
+.env.local
+dist/
+.DS_Store
+
+# Docker
+*.log
